@@ -1,0 +1,153 @@
+/* =========================
+   RESET
+========================= */
+/* Remove margens padrão, ajusta box model
+   e define fonte global da aplicação */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* =========================
+   FUNDO GERAL
+========================= */
+/* Estilo do fundo da página e centralização do app */
+body {
+  height: 100vh;
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e5e7eb;
+}
+
+/* =========================
+   CONTAINER PRINCIPAL
+========================= */
+/* Estrutura principal da aplicação */
+.app {
+  width: 96%;
+  height: 96%;
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 18px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+  display: grid;
+  grid-template-rows: auto 1fr;
+  overflow: hidden;
+}
+
+/* =========================
+   CABEÇALHO
+========================= */
+/* Área superior com título e subtítulo */
+header {
+  padding: 20px 30px;
+  background: linear-gradient(
+    90deg,
+    rgba(30, 41, 59, 0.9),
+    rgba(15, 23, 42, 0.9)
+  );
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Título principal */
+header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Subtítulo */
+header p {
+  font-size: 0.85rem;
+  color: #cbd5f5;
+  margin-top: 4px;
+}
+
+/* =========================
+   CONTEÚDO
+========================= */
+/* Layout principal: cena + painel lateral */
+.content {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+}
+
+/* =========================
+   CENA
+========================= */
+/* Área onde o canvas do Three.js é renderizado */
+#scene-container {
+  background: linear-gradient(180deg, #020617, #020617);
+}
+
+/* =========================
+   HUD LATERAL
+========================= */
+/* Painel de informações e descrição */
+aside {
+  padding: 24px;
+  background: linear-gradient(
+    180deg,
+    rgba(30, 41, 59, 0.95),
+    rgba(15, 23, 42, 0.95)
+  );
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Título do painel */
+aside h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Texto descritivo */
+aside p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #cbd5f5;
+}
+
+/* =========================
+   ZONAS
+========================= */
+/* Blocos informativos das seções A e B */
+.zone {
+  padding: 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.85rem;
+}
+
+/* Destaque do título das zonas */
+.zone strong {
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* Identidade visual da Seção A */
+.zone.a {
+  border-left: 4px solid #22c55e;
+}
+
+/* Identidade visual da Seção B */
+.zone.b {
+  border-left: 4px solid #ef4444;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+/* Informações finais do painel */
+footer {
+  margin-top: auto;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  opacity: 0.85;
+}

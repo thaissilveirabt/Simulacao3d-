@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Configuração básica do documento -->
+  <meta charset="UTF-8">
+
+  <!-- Título exibido na aba do navegador -->
+  <title>Simulação Gráfica — Transformações Afins</title>
+
+  <!-- Arquivo de estilos da aplicação -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Container principal da aplicação -->
+  <div class="app">
+
+    <!-- =========================
+         CABEÇALHO DA APLICAÇÃO
+    ========================== -->
+    <header>
+      <!-- Título principal -->
+      <h1>Simulação Gráfica com Transformações Afins e Iluminação</h1>
+
+      <!-- Subtítulo explicativo -->
+      <p>
+        Translação, Rotação, Escala e Modelo de Iluminação de Phong
+      </p>
+    </header>
+
+    <!-- =========================
+         CONTEÚDO PRINCIPAL
+    ========================== -->
+    <div class="content">
+
+      <!-- Área onde o Three.js renderiza a cena 3D -->
+      <div id="scene-container"></div>
+
+      <!-- Painel lateral de descrição -->
+      <aside>
+        <h2>Descrição</h2>
+
+        <!-- Texto explicativo geral -->
+        <p>
+          O objeto X se movimenta de forma contínua no ambiente, sofrendo
+          transformações afins e reagindo a diferentes zonas de iluminação.
+        </p>
+
+        <!-- Descrição da Seção A -->
+        <div class="zone a">
+          <strong>Seção A — Iluminação</strong>
+          Aumento da iluminação ambiente, difusa e especular (Phong).
+        </div>
+
+        <!-- Descrição da Seção B -->
+        <div class="zone b">
+          <strong>Seção B — Sombra</strong>
+          Redução da intensidade luminosa e do brilho especular.
+        </div>
+
+        <!-- Explicação do comportamento de fronteira -->
+        <p>
+          Caso o objeto ultrapasse os limites da tela, ele é reposicionado
+          aleatoriamente no espaço visível.
+        </p>
+
+        <!-- Rodapé informativo -->
+        <footer>
+          Ciências da Computação • Computação Gráfica
+        </footer>
+      </aside>
+
+    </div>
+  </div>
+
+  <!-- Biblioteca Three.js -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+
+  <!-- Script principal da simulação -->
+  <script src="main.js"></script>
+
+</body>
+</html>
